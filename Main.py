@@ -63,4 +63,4 @@ while True:
         ## case _ catches anything that didnt match the cases above
         ## e.g. if the user types 5 or a letter it tells them to try again instead of crashing
         case _:
-            print("Not an option, try again.")
+            print("Not an option, please try again.")
